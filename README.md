@@ -29,4 +29,24 @@ An end-to-end Machine Learning project that recommends similar movies using cont
 ## Dataset
 TMDB 5000 Movie Dataset.
 
+## Installation
 
+- https://github.com/kumarmj2024/movie-recommender-system-simple.git
+- pip install -r requirements.txt
+
+## Run Application
+
+***streamlit run app.py***
+
+## Live Demo
+- https://movie-recommender-system-simple.streamlit.app/
+
+
+## Future Improvements
+
+
+- Collaborative filtering
+- Personalized recommendations
+- Movie rating filters
+- Recommendation analytics dashboard
+- User watchlist
